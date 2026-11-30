@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  base: '/mahadevTAPP/',
   plugins: [
     react(),
     VitePWA({
@@ -16,10 +17,11 @@ export default defineConfig({
         background_color: '#090d16',
         display: 'standalone',
         orientation: 'any',
-        start_url: '/',
+        start_url: '/mahadevTAPP/',
+        scope: '/mahadevTAPP/',
         icons: [
           {
-            src: '/logo.svg',
+            src: 'logo.svg',
             sizes: 'any',
             type: 'image/svg+xml',
             purpose: 'any maskable'
